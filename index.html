@@ -1,1 +1,248 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Mumbai Pi GCV Events</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f2ee;
+      color: #25221e;
+    }
+
+    header {
+      background: #17130f;
+      color: white;
+      padding: 20px 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #f5bd45;
+      margin: 0;
+      font-size: 27px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      font-size: 14px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #21180d, #65420e, #17130f);
+      color: white;
+      text-align: center;
+      padding: 55px 18px;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      color: #ffd36a;
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: auto;
+      padding: 20px 15px;
+    }
+
+    .event-card {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 3px 15px #00000012;
+      margin-bottom: 20px;
+    }
+
+    .event-card h2 {
+      color: #8a5b0c;
+      margin-top: 0;
+    }
+
+    .detail {
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .price {
+      color: #a66a00;
+      font-size: 32px;
+      font-weight: bold;
+      text-align: center;
+      margin: 18px 0;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+      margin: 20px 0;
+    }
+
+    .menu a {
+      display: block;
+      text-align: center;
+      background: #241a0d;
+      color: white;
+      text-decoration: none;
+      padding: 17px 8px;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 15px;
+      border: 1px solid #d49b30;
+    }
+
+    .menu a:hover {
+      background: #9b680e;
+    }
+
+    .book-button {
+      display: block;
+      background: #d99a20;
+      color: #17130f;
+      text-decoration: none;
+      text-align: center;
+      padding: 17px;
+      border-radius: 10px;
+      font-size: 19px;
+      font-weight: bold;
+      margin-top: 18px;
+    }
+
+    .book-button:hover {
+      background: #f3bd4d;
+    }
+
+    footer {
+      background: #17130f;
+      color: white;
+      text-align: center;
+      padding: 22px 12px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    @media(max-width: 480px) {
+      .hero h2 {
+        font-size: 25px;
+      }
+
+      .menu {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>π Mumbai Pi GCV Events</h1>
+    <p>Welcome Pioneers | स्वागत है Pioneers</p>
+  </header>
+
+  <section class="hero">
+    <h2>Mumbai Pi GCV Events</h2>
+
+    <p>
+      एक शानदार आयोजन में आपका स्वागत है।<br>
+      Welcome to Mumbai Pi GCV Events.
+    </p>
+
+    <a class="book-button" href="?page=booking">
+      🎫 Book Your Ticket / टिकट बुक करें
+    </a>
+  </section>
+
+  <main class="container">
+
+    <section class="event-card">
+      <h2>Event Details / इवेंट की जानकारी</h2>
+
+      <div class="detail">
+        📅 <b>Date / तारीख:</b> 25 February 2027
+      </div>
+
+      <div class="detail">
+        📍 <b>Location / स्थान:</b> Mumbai, Maharashtra, India
+      </div>
+
+      <div class="detail">
+        🕘 <b>Time / समय:</b> 9:00 AM – 5:00 PM
+      </div>
+
+      <div class="detail">
+        🎟️ <b>Ticket Capacity / टिकट क्षमता:</b> 500
+      </div>
+
+      <div class="price">₹551 / Ticket</div>
+
+      <a class="book-button" href="?page=booking">
+        Book Ticket Now / अभी टिकट बुक करें
+      </a>
+    </section>
+
+    <section class="event-card">
+      <h2>Website Menu / वेबसाइट मेन्यू</h2>
+
+      <div class="menu">
+        <a href="?page=booking">
+          🎫 Book Ticket<br>टिकट बुक करें
+        </a>
+
+        <a href="?page=track">
+          🔍 Track Booking<br>बुकिंग देखें
+        </a>
+
+        <a href="?page=info">
+          ℹ️ Event Information<br>इवेंट जानकारी
+        </a>
+
+        <a href="?page=team">
+          👥 Event Team<br>आयोजन टीम
+        </a>
+      </div>
+    </section>
+
+    <section class="event-card">
+      <h2>Welcome Pioneers!</h2>
+
+      <p>
+        हम सभी Pioneers का Mumbai Pi GCV Events में
+        हार्दिक स्वागत करते हैं।
+      </p>
+
+      <p>
+        We warmly welcome all Pioneers to Mumbai Pi GCV Events.
+        Join us and be part of this special gathering.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <b>Mumbai Pi GCV Events</b><br>
+    25 February 2027 | Mumbai, Maharashtra, India<br>
+    © 2027 Mumbai Pi GCV Events
+  </footer>
+
+</body>
+</html>
