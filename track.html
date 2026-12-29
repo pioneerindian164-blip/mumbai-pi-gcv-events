@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Booking - Mumbai Pi GCV Events</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f3ef;color:#29231c}
+header{background:#211a13;color:white;text-align:center;padding:22px}
+.container{max-width:650px;margin:30px auto;padding:15px}
+.card{background:white;padding:25px;border-radius:13px;box-shadow:0 3px 12px #0001}
+h2{color:#98651f}
+label{display:block;font-weight:bold;margin:18px 0 8px}
+input{width:100%;padding:14px;border:1px solid #ccc;border-radius:7px;font-size:16px}
+button{width:100%;padding:14px;background:#a66c16;color:white;border:0;border-radius:8px;font-size:16px;margin-top:18px}
+#result{margin-top:20px;line-height:1.8;overflow-wrap:anywhere}
+a{color:#98651f}
+.note{color:#777;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>π Mumbai Pi GCV Events</h1>
+<p>Track Booking | बुकिंग की जानकारी</p>
+</header>
+
+<main class="container">
+<div class="card">
+<h2>Track Your Booking</h2>
+<p>अपनी बुकिंग की जानकारी देखने के लिए मोबाइल नंबर डालें।</p>
+
+<form id="trackForm">
+<label>Mobile Number | मोबाइल नंबर</label>
+<input id="mobile" type="tel" maxlength="10" pattern="[0-9]{10}" required placeholder="Enter 10 digit mobile number">
+<button type="submit">Search Booking | बुकिंग खोजें</button>
+</form>
+
+<div id="result"></div>
+<p><a href="index.html">← Back to Home | होम पेज पर जाएँ</a></p>
+</div>
+</main>
+
+<script>
+document.getElementById("trackForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  const mobile=document.getElementById("mobile").value.trim();
+  const result=document.getElementById("result");
+  result.textContent="Booking search connection will be added after secure backend setup.";
+});
+</script>
+</body>
+</html>
