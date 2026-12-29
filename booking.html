@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Ticket - Mumbai Pi GCV Events</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f3ef;color:#29231c}
+header{background:#211a13;color:white;text-align:center;padding:22px}
+header h1{margin:0}
+.container{max-width:650px;margin:25px auto;padding:15px}
+.card{background:white;padding:25px;border-radius:13px;box-shadow:0 3px 12px #0001}
+h2{color:#98651f;margin-top:0}
+label{display:block;font-weight:bold;margin:16px 0 7px}
+input,select{width:100%;padding:13px;border:1px solid #ccc;border-radius:7px;font-size:16px}
+.total{background:#faf3e6;padding:16px;border-radius:8px;margin-top:20px;font-size:19px;font-weight:bold}
+button{width:100%;background:#a66c16;color:white;border:0;padding:15px;border-radius:8px;font-size:17px;margin-top:20px}
+.note{color:#777;font-size:13px;line-height:1.6}
+a{color:#98651f}
+</style>
+</head>
+<body>
+
+<header>
+<h1>π Mumbai Pi GCV Events</h1>
+<p>Ticket Booking | टिकट बुकिंग</p>
+</header>
+
+<main class="container">
+<div class="card">
+<h2>Book Your Ticket</h2>
+<p>कृपया अपनी सही जानकारी भरें।</p>
+
+<form id="bookingForm">
+
+<label>Full Name | पूरा नाम</label>
+<input type="text" name="name" required placeholder="Enter your full name">
+
+<label>Mobile Number | मोबाइल नंबर</label>
+<input type="tel" name="mobile" required pattern="[0-9]{10}" maxlength="10" placeholder="10 digit mobile number">
+
+<label>Email Address | ईमेल</label>
+<input type="email" name="email" required placeholder="Enter your email">
+
+<label>City | शहर</label>
+<input type="text" name="city" required placeholder="Enter your city">
+
+<label>Number of Tickets | टिकटों की संख्या</label>
+<select id="quantity" name="quantity">
+<option value="1">1 Ticket</option>
+<option value="2">2 Tickets</option>
+<option value="3">3 Tickets</option>
+<option value="4">4 Tickets</option>
+<option value="5">5 Tickets</option>
+</select>
+
+<div class="total">
+Total Amount | कुल राशि: ₹<span id="total">551</span>
+</div>
+
+<button type="submit">Continue to Payment</button>
+<p class="note">
+Ticket Price: ₹551 per person.<br>
+प्रति व्यक्ति टिकट मूल्य ₹551 है।
+</p>
+</form>
+
+<p id="message" class="note"></p>
+<p><a href="index.html">← Back to Home | होम पेज पर जाएँ</a></p>
+</div>
+</main>
+
+<script>
+const quantity = document.getElementById("quantity");
+const total = document.getElementById("total");
+
+quantity.addEventListener("change", function(){
+  total.textContent = Number(quantity.value) * 551;
+});
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  document.getElementById("message").textContent =
+    "Booking form design is ready. Payment connection will be added after secure backend setup.";
+});
+</script>
+
+</body>
+</html>
